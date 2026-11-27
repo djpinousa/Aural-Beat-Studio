@@ -9,7 +9,8 @@ Aural Beat Studio is a free Windows app for DJs and producers. It has three work
 - **AURAL MIX:** two decks with EQ, stems and mashup ideas.
 
 **Website:** https://djpinousa.github.io/Aural-Beat-Studio/
-**Download:** [latest release](https://github.com/djpinousa/Aural-Beat-Studio/releases/latest) (Windows 10/11, 64-bit)
+**Download:** [latest release](https://github.com/djpinousa/Aural-Beat-Studio/releases/latest) (Windows 10/11, 64-bit). The first public build is being finalised.
+**macOS:** in the works and coming soon.
 
 > This is an **early alpha**. Expect rough edges, and keep backups of anything important.
 > The installer is not code-signed yet, so Windows SmartScreen may warn you: choose **More info → Run anyway**.
