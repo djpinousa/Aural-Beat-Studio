@@ -79,6 +79,9 @@ h4 { font-size: 15px; color: var(--muted); text-transform: uppercase; letter-spa
 .btn:hover { text-decoration: none; transform: translateY(-1px); filter: brightness(1.08); }
 .btn-primary { background: var(--grad); }
 .btn-ghost { background: #1d2536; border-color: #3c4961; color: #e0e8ff; }
+.btn-soon { background: rgba(191, 95, 255, .1); border-color: rgba(191, 95, 255, .55); color: #e3c4ff; cursor: default; }
+.btn-soon:hover { transform: none; filter: none; }
+.pending { margin: 0 0 14px; padding: 10px 14px; border-radius: 10px; background: rgba(0, 212, 255, .08); border: 1px solid rgba(0, 212, 255, .35); font-size: 15px; }
 .btn-coffee { background: linear-gradient(90deg, #ffb347, #ff5fc8); font-size: 18px; padding: 15px 30px; }
 
 /* alpha note */
@@ -116,6 +119,10 @@ figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; text-align:
 .dl-card p { color: #c9d4ee; }
 .req ul { margin: 0 0 14px; padding-left: 18px; color: #c9d4ee; }
 .req li { margin: 4px 0; }
+.soon { color: var(--violet); font-weight: 600; white-space: nowrap; }
+.mac-soon { margin-top: 22px; padding: 14px 16px; border-radius: 12px; border: 1px dashed rgba(191, 95, 255, .5); background: rgba(191, 95, 255, .07); }
+.mac-soon p { margin: 6px 0 0; font-size: 14px; }
+.mac-soon .pill.small { color: var(--violet); border-color: rgba(191, 95, 255, .5); background: rgba(191, 95, 255, .12); margin-bottom: 0; }
 
 /* support */
 .support { text-align: center; padding-bottom: 40px; }
