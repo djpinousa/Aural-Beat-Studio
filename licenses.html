@@ -19,8 +19,8 @@
 
 <h2>Source code of the GPL components</h2>
 <div class="box">
-<p>FFmpeg, Rubber Band and the Mixxx tempo helper are separate programs licensed under the GNU GPL. They run as their own processes and aren't linked into Aural Beat Studio. Their complete corresponding source code is attached to every release on the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases">Releases page</a>. If you can't get it there, write to <a href="mailto:djpino.mix@gmail.com">djpino.mix@gmail.com</a> and we'll send it, for at least three years after each release.</p>
-<p>The Qt libraries (LGPL-3.0) and libsndfile (LGPL-2.1) are unmodified, dynamically loaded libraries. You may replace them with compatible builds. Links to their sources are in the notices in the <code>LICENSES</code> folder.</p>
+<p>FFmpeg, Rubber Band and the Mixxx tempo helper are separate programs licensed under the GNU GPL. They run as their own processes and aren't linked into Aural Beat Studio. Their source code is attached to every release on the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases">Releases page</a>, with a list (SOURCES.md) of every component, version and download. A few libraries inside the FFmpeg build have no published exact version; those are available on request. If you can't get it there, write to <a href="mailto:djpino.mix@gmail.com">djpino.mix@gmail.com</a> and we'll send it, for at least three years after each release.</p>
+<p>The Qt libraries (LGPL-3.0), libsndfile (LGPL-2.1) and libsoxr (LGPL-2.1) are unmodified, dynamically loaded libraries; their sources are also attached to each release. You may replace them with compatible builds. Links to their sources are in the notices in the <code>LICENSES</code> folder.</p>
 </div>
 
 <h2>Third-party components</h2>
@@ -35,27 +35,29 @@
 <tr><td>ONNX Runtime with DirectML</td><td>Running the analysis and stem models</td><td>MIT (DirectML: Microsoft licence terms)</td></tr>
 <tr><td>Beat This! (small0 weights)</td><td>Beat and downbeat model</td><td>MIT</td></tr>
 <tr><td>OpenKeyScan</td><td>Key detection model and server</td><td>MIT</td></tr>
-<tr><td>S-KEY</td><td>Key detection model</td><td>See the notice in <code>LICENSES\models</code></td></tr>
+<tr><td>S-KEY (Deezer)</td><td>Key detection model</td><td>Code MIT; the model weights come with Deezer's own conditions (see <code>LICENSES\models</code>)</td></tr>
 <tr><td>Signalsmith Stretch / Linear</td><td>Real-time pitch and tempo (PitchFlex)</td><td>MIT</td></tr>
 <tr><td>librosa, NumPy, SciPy, numba, pyqtgraph and other Python packages</td><td>Analysis and drawing</td><td>ISC / BSD / MIT and others (texts in <code>LICENSES\python-packages</code>)</td></tr>
 <tr><td>Inter typeface</td><td>Fonts</td><td>SIL Open Font License 1.1</td></tr>
-<tr><td>PortAudio (ASIO support)</td><td>Audio output</td><td>See its notice</td></tr>
+<tr><td>PortAudio</td><td>Audio output</td><td>MIT</td></tr>
+<tr><td>Rust standard library, miniz_oxide, adler2</td><td>Inside the app's own tag engine</td><td>MIT / Apache-2.0 / Zlib</td></tr>
+<tr><td>python-soxr (libsoxr)</td><td>Sample-rate conversion</td><td>LGPL-2.1</td></tr>
 </table>
 <p class="fine">The 6-stem separation model is DJ Pino's own model and ships only in encrypted form inside the stem engine.</p>
 
 <h2 id="eula">End-user licence (public early alpha)</h2>
 <div class="box">
-<p><b>Aural Beat Studio · DJ &amp; Prod. Tools · by DJ Pino.</b> By installing or using the app you agree to these terms.</p>
+<p><b>Aural Beat Studio · DJ &amp; Prod. Tools · by DJ Pino</b> · version of 28 November 2026. By installing or using the app you agree to these terms. The same text is shown by the installer.</p>
 <ol>
 <li><b>Free, with an optional donation.</b> The app is free. A donation is a gift. It doesn't buy extra rights, support, updates or any warranty.</li>
 <li><b>What you may do.</b> Install and use the app on computers you own or control, for your own music work.</li>
 <li><b>Early alpha.</b> This is an unfinished test build. It may contain bugs, crash, or damage or lose files. Keep backups, test with copies of your music and don't rely on it for a live set. Features may change or be removed. Please send feedback to <a href="mailto:djpino.mix@gmail.com">djpino.mix@gmail.com</a>. We may use it freely to improve the app.</li>
-<li><b>Sharing.</b> Please share the link to this page rather than the installer file. Don't sell or rent the app, and don't publish modified copies of it. Don't remove or change its copyright or licence notices.</li>
-<li><b>Third-party components</b> are licensed to you under their own terms (see above), which take precedence for those components. Nothing here limits your rights under an open-source licence.</li>
-<li><b>Your data.</b> The app works on your computer and doesn't send anything by itself.</li>
-<li><b>No warranty.</b> The app is provided "as is", without warranty of any kind, to the extent the law allows.</li>
-<li><b>Limit of liability.</b> To the extent the law allows, we aren't liable for any loss or damage from installing or using the app. Nothing here limits consumer rights that can't be limited.</li>
-<li><b>Ending.</b> This licence ends automatically if you break it. Then uninstall the app (Windows Settings → Apps).</li>
+<li><b>Sharing.</b> Please share the link to the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases">download page</a> rather than the installer file. Don't sell or rent the app, and don't publish modified copies of it. Don't remove or change its copyright or licence notices.</li>
+<li><b>Third-party components.</b> They are listed above and in <code>THIRD_PARTY_NOTICES.txt</code> in the app's folder; their licence texts are in its <code>LICENSES</code> folder. Each is licensed to you under its own terms, which take precedence for that component; some model weights come with their own conditions (<code>LICENSES\models</code>). Nothing here limits your rights under an open-source licence: you may modify, replace and reverse engineer the GPL and LGPL components (for example FFmpeg, Rubber Band, the Mixxx tempo helper, Qt and libsndfile) as their licences allow. Their source code is published with each release and is also available on request. Microsoft DirectML is licensed by Microsoft under its own terms: you may not reverse engineer, decompile or disassemble it, except where the law expressly allows it.</li>
+<li><b>Your data.</b> The app works on your computer and doesn't send anything by itself. The Microsoft components it includes (ONNX Runtime and DirectML) are covered by Microsoft's own terms and privacy statement, included in the <code>LICENSES</code> folder.</li>
+<li><b>No warranty.</b> The app is provided "as is", without warranty of any kind, including merchantability, fitness for a particular purpose and non-infringement, to the extent the law allows.</li>
+<li><b>Limit of liability.</b> To the extent the law allows, we aren't liable for any loss or damage from installing or using the app, including lost files, data or income. Nothing here limits consumer rights that can't be limited.</li>
+<li><b>Ending.</b> This licence ends automatically if you break it. Then uninstall the app (Start menu or Windows Settings → Apps).</li>
 </ol>
 </div>
 </main>
