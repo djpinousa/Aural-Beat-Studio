@@ -110,7 +110,11 @@ figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; text-align:
 /* gallery */
 .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
 .gallery img, .minis img { border-radius: 12px; border: 1px solid var(--line); margin: 0 auto; }
-.minis { display: flex; justify-content: center; align-items: flex-end; gap: 24px; margin-top: 28px; flex-wrap: wrap; }
+.minis { display: flex; justify-content: center; align-items: center; gap: 24px; margin-top: 28px; flex-wrap: wrap; }
+/* even rows: every screenshot sits in a frame of the same shape as its neighbour */
+.gallery img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: contain; background: rgba(255, 255, 255, .025); }
+.gallery .wide img { aspect-ratio: 12 / 5; }
+.gallery .tall img { aspect-ratio: 1 / 1; }
 
 /* download */
 .dl-card {
