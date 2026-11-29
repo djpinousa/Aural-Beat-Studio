@@ -92,7 +92,7 @@ h4 { font-size: 15px; color: var(--muted); text-transform: uppercase; letter-spa
 .alpha-note strong { color: #fff; }
 
 /* feature cards */
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
 .card ul { margin: 0; padding-left: 18px; color: #c9d4ee; }
 .card li { margin: 6px 0; }
@@ -100,6 +100,7 @@ h4 { font-size: 15px; color: var(--muted); text-transform: uppercase; letter-spa
 .dot.cyan { background: var(--cyan); box-shadow: 0 0 12px var(--cyan); }
 .dot.violet { background: var(--violet); box-shadow: 0 0 12px var(--violet); }
 .dot.pink { background: var(--pink); box-shadow: 0 0 12px var(--pink); }
+.dot.green { background: #39e0a8; box-shadow: 0 0 12px #39e0a8; }
 
 figure { margin: 0; }
 figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; text-align: center; }
