@@ -7,7 +7,9 @@ Aural Beat Studio is a free Windows app for DJs and producers. It has three work
 - **Beatgrid, Warp & Video:** analyse a song, get an even beatgrid with warp markers, and export the warped audio or video.
 - **Analyze, Key & Tag:** key, tempo, energy and cue points for your whole library.
   Its **AURAL MIX** view adds two decks with EQ, stems and mashup ideas.
-- **Master & Polish** (new in 1.0.5): drop a finished song and get a release-ready master from the closest of 166 smart presets, then fine-tune the EQ, stereo width, dynamics and loudness and export a 24-bit WAV.
+- **Master & Polish:** drop a finished song and get a release-ready master from the closest of 166 smart presets, then fine-tune the EQ, stereo width, dynamics and loudness and export a 24-bit WAV.
+
+New in 1.0.6: one library for the whole app, right beside the beat grid (a song analysed once opens ready to play everywhere), a smooth video preview that follows the music, cue export to VirtualDJ and djay Pro, an even button layout in AURAL MIX, and update notices: the app tells you when a new version is published and can download and install it for you.
 
 **Website:** https://djpinousa.github.io/Aural-Beat-Studio/
 **Download:** [latest release](https://github.com/djpinousa/Aural-Beat-Studio/releases/latest) (Windows 10/11, 64-bit).
