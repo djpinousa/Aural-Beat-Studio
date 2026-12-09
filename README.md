@@ -22,7 +22,7 @@ New in 1.0.8: Aural Studio Pro has its own User Guide (F1 in the studio, or the 
 ## Support
 
 Aural Beat Studio is free. If it helps you, you can [buy me a coffee](https://buymeacoffee.com/djpino).
-Bugs and ideas: djpino.mix@gmail.com
+Report bugs and share ideas on GitHub Issues: https://github.com/djpinousa/Aural-Beat-Studio/issues
 
 ## About this repository
 
