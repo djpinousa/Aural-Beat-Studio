@@ -10,7 +10,7 @@ Aural Beat Studio is a free Windows app for DJs and producers. It has four works
 - **Master & Polish:** drop a finished song and get a release-ready master from the closest of 166 smart presets, then fine-tune the EQ, stereo width, dynamics and loudness and export a 24-bit WAV.
 - **Aural Studio Pro:** a complete music production studio (arrange audio and MIDI, record, play instruments, effects and plug-ins, mix and export, music videos included), working with the app's own beat grid, stems, PitchFlex Pro and video engine.
 
-New in 1.0.18: one library for every workspace, songs that already have an analysis open in a few seconds everywhere, stem separation that keeps going when the graphics card struggles, a Spectrum button that opens AuralSpek (a spectrum analyser that comes with the app), and a Key button, +6 dB faders and looping MIDI clips in Aural Studio Pro.
+New in 1.0.19: the Spectrum button opens AuralSpek at once, stems you start in Aural Studio Pro are kept when you close it, stem separation on the graphics card no longer hangs, Export Audio in Aural Studio Pro starts with the whole song, and a crash on the first start after an update is fixed.
 
 **Website:** https://djpinousa.github.io/Aural-Beat-Studio/
 **Download:** [latest release](https://github.com/djpinousa/Aural-Beat-Studio/releases/latest) (Windows 10/11, 64-bit).
