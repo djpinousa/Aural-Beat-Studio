@@ -2,30 +2,33 @@
 
 Even beat grids. Perfectly warped tracks.
 
-Aural Beat Studio is a free Windows app for DJs and producers. It has four workspaces:
+Aural Beat Studio is a free Windows app for DJs and producers. Choose from four workspaces.
 
-- **Beatgrid, Warp & Video:** analyse a song, get an even beatgrid with warp markers, and export the warped audio or video.
-- **Analyze, Key & Tag:** key, tempo, energy and cue points for your whole library.
-  Its **AURAL MIX** view adds two decks with EQ, stems and mashup ideas.
-- **Master & Polish:** drop a finished song and get a release-ready master from the closest of 166 smart presets, then fine-tune the EQ, stereo width, dynamics and loudness and export a 24-bit WAV.
-- **Aural Studio Pro:** a complete music production studio (arrange audio and MIDI, record, play instruments, effects and plug-ins, mix and export, music videos included), working with the app's own beat grid, stems, PitchFlex Pro and video engine.
+- **Beatgrid, Warp & Video** detects beats, lets you correct warp markers and exports audio or video. You can also send audio to Ableton with the Full grid.
+- **Analyze, Key & Tag** finds the original tempo, key, energy and cue points for your library. Try blends on two decks with EQ and stems in **AURAL MIX**.
+- **Master & Polish** suggests a starting point from 166 presets. Adjust tone, stereo width, dynamics and loudness, then export a 24-bit WAV.
+- **Aural Studio Pro** brings the same beat grid, stems and video engine into a studio for arranging, recording, mixing and exporting audio and MIDI.
 
-In 1.0.21, Beat Grid Warp & Video and Studio Pro use finer timing corrections between beats. Send the Full grid to Ableton with your audio, or use Export for video. Studio Pro adds a dockable mixer, precise volume automation and a taller waveform. To start on a particular hit, right-click its marker, choose **Set 1.1.1 Here**, then **Warp From Here**.
+## New in 1.0.22
 
-**Website:** https://djpinousa.github.io/Aural-Beat-Studio/
-**Download:** [latest release](https://github.com/djpinousa/Aural-Beat-Studio/releases/latest) (Windows 10/11, 64-bit).
-**macOS:** in the works and coming soon.
+Try the A/B crossfader in Studio Pro. Put one track on A and another on B, leave the drums unassigned, then move the fader to blend the two tracks while the drums stay steady. Double-click the fader to center it.
 
-> This is an **early alpha**. Expect rough edges, and keep backups of anything important.
-> The installer is not code-signed yet, so Windows SmartScreen may warn you. Check the download against the SHA-256 checksums in the release before installing.
+You can also capture a MIDI phrase after playing it, build a performance from several takes and apply the groove of one clip to another. Studio Pro adds seven themes, color-coded stems and a layout that adapts as you resize the window.
+
+[Website](https://djpinousa.github.io/Aural-Beat-Studio/) · [Latest Windows release](https://github.com/djpinousa/Aural-Beat-Studio/releases/latest) · [1.0.22 release notes](https://github.com/djpinousa/Aural-Beat-Studio/releases/tag/v1.0.22)
+
+[Beat Studio guide (PDF)](https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.22/AuralBeatStudio_User_Guide_Alpha_1.0.22.pdf) · [Studio Pro guide (PDF)](https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.22/AuralStudioPro_User_Guide_Alpha_1.0.22.pdf)
+
+> This **early alpha** runs on 64-bit Windows 10 and 11. Keep backups and use project copies. Earlier versions can discard new project settings when saving.
+>
+> Windows SmartScreen may warn you because the installer is unsigned. Compare the installer’s SHA-256 hash with the [published checksums](https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.22/SHA256SUMS.txt) before installing.
 
 ## Support
 
-Aural Beat Studio is free. If it helps you, you can [buy me a coffee](https://buymeacoffee.com/djpino).
-Report bugs and share ideas on GitHub Issues: https://github.com/djpinousa/Aural-Beat-Studio/issues
+If the app helps you, you can [buy me a coffee](https://buymeacoffee.com/djpino). [Report a bug or share an idea](https://github.com/djpinousa/Aural-Beat-Studio/issues).
 
 ## About this repository
 
-This repository hosts the website and release downloads.
+This repository hosts the public website and release downloads. To install the app, choose the Windows installer under **Assets** on the release page.
 
 DJ & Prod. Tools, by DJ Pino.
