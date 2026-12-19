@@ -11,6 +11,10 @@ Aural Beat Studio is a free Windows app for DJs and producers. Choose from four 
 
 ## New in 1.0.22
 
+> **Already using 1.0.22?** To give new clips different colors right away, open Studio Pro and choose **Settings → Appearance → Track and clip colours → New clips → Distinct**.
+>
+> Or download the updated 1.0.22 installer, close Aural Beat Studio, run the installer and choose **Repair**. The update sets blank color preferences in older profiles to **Distinct** once, even if you previously chose **Track colour**. You can switch back to **Track colour** at any time.
+
 Try the A/B crossfader in Studio Pro. Put one track on A and another on B, leave the drums unassigned, then move the fader to blend the two tracks while the drums stay steady. Double-click the fader to center it.
 
 You can also capture a MIDI phrase after playing it, build a performance from several takes and apply the groove of one clip to another. Studio Pro adds seven themes, color-coded stems and a layout that adapts as you resize the window.
