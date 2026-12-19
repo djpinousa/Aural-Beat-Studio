@@ -17,7 +17,7 @@ In 1.0.20, Full Song exports the whole Arrangement even with a short playback lo
 **macOS:** in the works and coming soon.
 
 > This is an **early alpha**. Expect rough edges, and keep backups of anything important.
-> The installer is not code-signed yet, so Windows SmartScreen may warn you: choose **More info → Run anyway**.
+> The installer is not code-signed yet, so Windows SmartScreen may warn you. Check the download against the SHA-256 checksums in the release before installing.
 
 ## Support
 

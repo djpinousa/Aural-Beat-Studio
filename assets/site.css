@@ -178,3 +178,6 @@ main img[data-zoom], figure img { cursor: zoom-in; }
 }
 .lb-x:hover, .lb-x:focus-visible { border-color: var(--cyan); outline: none; }
 
+
+.guide-links { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.guide-links a { display: inline-block; }
