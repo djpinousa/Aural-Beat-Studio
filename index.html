@@ -30,7 +30,7 @@
     <span class="pill">Early alpha · Free for Windows · macOS coming soon</span>
     <h1>Even beat grids.<br><span class="grad">Perfectly warped tracks.</span></h1>
     <p class="lead">Find the tempo, downbeat and key of a song. Lock it to the grid, keep video in sync and send the track to Ableton with its warp markers. Arrange, record and mix in <b>Aural Studio Pro</b> with the same beat grid, stems and video engine.</p>
-    <p><b>New in 1.0.20</b> · Export the full song with a loop still on. Fit more scenes on screen, undo a send adjustment in one step and extend matching loops with Duplicate Time.</p>
+      <p><b>New in 1.0.21</b> &middot; Tighten drum hits between beats, keep video in sync through tempo changes and shape volume fades in Studio Pro. Move the video preview to a second monitor and resize it from any corner.</p>
     <div class="cta">
       <a class="btn btn-primary" href="#download">Download for Windows</a>
       <a class="btn btn-ghost" href="https://buymeacoffee.com/djpino" target="_blank" rel="noopener">☕ Buy me a coffee</a>
@@ -57,7 +57,7 @@
         <li>Warp and quantize any track to a Global BPM, with video that stays frame-accurate</li>
         <li>Change key (±6), re-pitch / beat-slice / vinyl modes, metronome, loops</li>
         <li>6-stem separation: vocals, drums, bass, guitar, piano and other</li>
-        <li>Export audio, stems and video, or <b>Send to Ableton</b> with warp markers on every beat</li>
+        <li>Export audio, stems and video, or <b>Send to Ableton</b> with the Full grid option for finer warp markers</li>
         <li>Your library right beside the grid, with cover art, key and tempo: click a song and it's ready to edit</li>
         <li>A smooth video preview that follows the music through tempo changes, loops and cue jumps</li>
       </ul>
@@ -94,22 +94,23 @@
       </ul>
     </article>
     <article class="card">
-      <h3><span class="dot cyan"></span>Aural Studio Pro <span class="pill small">Updated in 1.0.20</span></h3>
+      <h3><span class="dot cyan"></span>Aural Studio Pro <span class="pill small">Updated in 1.0.21</span></h3>
       <ul>
         <li>A complete music production studio: arrange audio and MIDI, record, play the built-in instruments, effects and plug-ins, mix and export</li>
+          <li>Dock or detach the mixer. Adjust track levels, sends and routing, then fine-tune a fade by dragging the automation line or typing a precise value.</li>
         <li>Your Aural Beat Studio library in the browser: drag a song or music video onto a track and it comes in with the app's own beat grid and tempo; stems come from the same separator</li>
         <li>Time-stretching with PitchFlex Pro (Complex and Complex Pro keep the voice natural)</li>
         <li>Fast editing: warp markers, clip loops, zoom right down to single samples (the mouse wheel zooms anywhere, around the pointer), track headers on the left or right, and tempo on the arrow keys</li>
         <li>Music videos: the app's smooth video preview and video export follow your arrangement</li>
         <li>Switch to the other workspaces and back without losing anything</li>
-        <li>Its own User Guide for beginners and DJs: press F1 in the studio, or read the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.20/AuralStudioPro_User_Guide_Alpha_1.0.20.pdf">Aural Studio Pro User Guide (PDF)</a></li>
+        <li>Its own User Guide for beginners and DJs: press F1 in the studio, or read the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.21/AuralStudioPro_User_Guide_Alpha_1.0.21.pdf">Aural Studio Pro User Guide (PDF)</a></li>
       </ul>
     </article>
   </div>
 
   <figure class="wide">
     <img src="assets/img/shot_concept_warp.webp" alt="Diagram: drifting beats in the original song are moved onto an even grid by warp markers" width="1600" height="567" loading="lazy">
-    <figcaption>Warping: one marker per beat moves every beat exactly onto the grid. That's what keeps blends, loops and video tight.</figcaption>
+    <figcaption>Warp markers align beats and detected hits between them. The picture follows the same timing map as the audio.</figcaption>
   </figure>
 </section>
 
@@ -141,9 +142,9 @@
     <div>
       <h3>Aural Beat Studio <span class="pill small">early alpha</span></h3>
       <p>Windows 10 / 11 (64-bit) · free</p>
-      <a class="btn btn-primary" href="https://github.com/djpinousa/Aural-Beat-Studio/releases/latest">Get installer (1.0.20)</a>
-      <p class="guide-links"><a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.20/AuralBeatStudio_User_Guide_Alpha_1.0.20.pdf">Beat Studio guide (PDF)</a><a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.20/AuralStudioPro_User_Guide_Alpha_1.0.20.pdf">Studio Pro guide (PDF)</a></p>
-      <p class="fine">Each release lists its SHA-256 checksum and what's new, and carries the source code of the open-source parts. <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases">All releases</a></p>
+      <a class="btn btn-primary" href="https://github.com/djpinousa/Aural-Beat-Studio/releases/latest">Get installer (1.0.21)</a>
+      <p class="guide-links"><a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.21/AuralBeatStudio_User_Guide_Alpha_1.0.21.pdf">Beat Studio guide (PDF)</a><a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.21/AuralStudioPro_User_Guide_Alpha_1.0.21.pdf">Studio Pro guide (PDF)</a></p>
+        <p class="fine">See the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/tag/v1.0.21">release notes</a> for timing changes and download checksums. <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases">All releases</a></p>
       <div class="mac-soon"><b>macOS</b> <span class="pill small">coming soon</span><p>A macOS version is in the works and coming soon. Check back here for it.</p></div>
     </div>
     <div class="req">
@@ -156,7 +157,7 @@
       </ul>
       <h4>Good to know</h4>
       <ul>
-        <li>The installer isn't code-signed yet, so Windows may show "Windows protected your PC". Check the installer against the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.20/SHA256SUMS.txt">published SHA-256 checksums</a> before installation.</li>
+        <li>The installer isn't code-signed yet, so Windows may show "Windows protected your PC". Check the installer against the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.21/SHA256SUMS.txt">published SHA-256 checksums</a> before installation.</li>
         <li>The first analysis after installing takes longer while the app prepares itself. After that it's fast.</li>
         <li>Uninstall any time from Windows Settings → Apps.</li>
       </ul>
@@ -175,7 +176,7 @@
 
 <footer class="foot">
   <div class="credit"><span class="credit-top">DJ &amp; Prod. Tools</span><span class="credit-sub">by DJ Pino</span></div>
-  <p><a href="licenses.html">Open-source components &amp; licences</a> · <a href="licenses.html#eula">End-user licence</a> · <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases">Releases</a></p>
+    <p><a href="https://github.com/djpinousa/Aural-Beat-Studio/releases">Releases</a></p>
   <p class="fine">Ableton and Ableton Live are trademarks of Ableton AG. Other names belong to their owners. Aural Beat Studio isn't affiliated with them.</p>
 </footer>
 

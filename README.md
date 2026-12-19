@@ -10,7 +10,7 @@ Aural Beat Studio is a free Windows app for DJs and producers. It has four works
 - **Master & Polish:** drop a finished song and get a release-ready master from the closest of 166 smart presets, then fine-tune the EQ, stereo width, dynamics and loudness and export a 24-bit WAV.
 - **Aural Studio Pro:** a complete music production studio (arrange audio and MIDI, record, play instruments, effects and plug-ins, mix and export, music videos included), working with the app's own beat grid, stems, PitchFlex Pro and video engine.
 
-In 1.0.20, Full Song exports the whole Arrangement even with a short playback loop on. Session and the browser fit more on screen. Undo a send drag in one step, or use Duplicate Time to extend a matching active loop.
+In 1.0.21, Beat Grid Warp & Video and Studio Pro use finer timing corrections between beats. Send the Full grid to Ableton with your audio, or use Export for video. Studio Pro adds a dockable mixer, precise volume automation and a taller waveform. To start on a particular hit, right-click its marker, choose **Set 1.1.1 Here**, then **Warp From Here**.
 
 **Website:** https://djpinousa.github.io/Aural-Beat-Studio/
 **Download:** [latest release](https://github.com/djpinousa/Aural-Beat-Studio/releases/latest) (Windows 10/11, 64-bit).
@@ -26,8 +26,6 @@ Report bugs and share ideas on GitHub Issues: https://github.com/djpinousa/Aural
 
 ## About this repository
 
-This repository holds the website (GitHub Pages) and the release downloads. The app's own source code is not published here.
-Each release also includes the source code of the open-source (GPL) programs bundled with the app (AuralSpek included), and the complete source code of Aural Studio Pro (AGPL-3.0).
-See the [licences page](https://djpinousa.github.io/Aural-Beat-Studio/licenses.html) for details.
+This repository hosts the website and release downloads.
 
 DJ & Prod. Tools, by DJ Pino.
