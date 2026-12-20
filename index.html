@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aural Beat Studio · Even beat grids, perfect warps, key &amp; BPM, mastering for DJs</title>
-<meta name="description" content="Aural Beat Studio is a free Windows app for DJs and producers. Warp music and video, find BPM and key, separate stems, record takes and mix tracks in Aural Studio Pro. Early alpha.">
+<meta name="description" content="Free Windows software for DJs and producers. Warp songs and video, separate stems and mix in Aural Studio Pro with 52 built-in devices and BPM automation. Early alpha.">
 <meta property="og:title" content="Aural Beat Studio (early alpha)">
-<meta property="og:description" content="Even beat grids, perfectly warped tracks, BPM / key / cues, 6 stems and Send to Ableton. Free for Windows.">
+<meta property="og:description" content="Warp tracks, find the key, split stems and build a mix with 52 Studio Pro devices and BPM automation. Free for Windows.">
 <meta property="og:image" content="assets/img/shot_bg_main.webp">
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="assets/site.css">
@@ -30,7 +30,7 @@
     <span class="pill">Early alpha · Free for Windows · macOS coming soon</span>
     <h1>Even beat grids.<br><span class="grad">Perfectly warped tracks.</span></h1>
     <p class="lead">Find the tempo, downbeat and key of a song. Lock it to the grid, keep video in sync and send the track to Ableton with its warp markers. Arrange, record and mix in <b>Aural Studio Pro</b> with the same beat grid, stems and video engine.</p>
-    <p><b>New in 1.0.22</b> &middot; Blend tracks with the A/B crossfader, build a performance from multiple takes and spot each stem by color. Studio Pro now fits the mixer and clip controls to your window.</p>
+    <p><b>New in 1.0.23</b> &middot; Draw tempo changes in <a href="#studio">Studio Pro</a> and shape a track with 52 built-in devices. Export a mix, selected tracks or a music video from the top bar.</p>
     <div class="cta">
       <a class="btn btn-primary" href="#download">Download for Windows</a>
       <a class="btn btn-ghost" href="https://buymeacoffee.com/djpino" target="_blank" rel="noopener">☕ Buy me a coffee</a>
@@ -94,15 +94,16 @@
       </ul>
     </article>
     <article class="card">
-      <h3><span class="dot cyan"></span>Aural Studio Pro <span class="pill small">Updated in 1.0.22</span></h3>
+      <h3><span class="dot cyan"></span>Aural Studio Pro <span class="pill small">Updated in 1.0.23</span></h3>
       <ul>
         <li>Arrange audio and MIDI, record with instruments and plug-ins, and export a song or music video</li>
         <li>Drag songs from your library onto a track with the same Aural beat grid and tempo</li>
         <li>Recover a phrase you just played with Capture MIDI, or combine your favorite parts of recorded takes</li>
-        <li>Extract a groove from a clip and apply it to another part</li>
+        <li>Build a chain from 17 instruments, 28 audio effects and 7 MIDI effects, including racks</li>
+        <li>Right-click BPM and choose <b>Show Automation</b> to draw a tempo ramp on the Master track. Choose <b>Show Automation In New Lane</b> to keep another envelope in view.</li>
         <li>Zoom from a full song to individual stereo samples. In the Sample panel, choose a mode beside Warp to suit drums, vocals or a full mix.</li>
-        <li>Find clips by color, choose from seven additional themes and resize the window to fit your screen</li>
-        <li>Press F1 for help or read the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.22/AuralStudioPro_User_Guide_Alpha_1.0.22.pdf">Studio Pro guide (PDF)</a></li>
+        <li>Try Wavetable with Arpeggiator, then add EQ-8 and Delay. Switch each device on or off to hear its contribution.</li>
+        <li>Press F1 for help or read the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.23/AuralStudioPro_User_Guide_Alpha_1.0.23.pdf">Studio Pro guide (PDF)</a></li>
       </ul>
     </article>
     <article class="card">
@@ -113,7 +114,10 @@
         <li>Send tracks and groups to as many as 12 returns. Choose whether a send follows the fader.</li>
         <li>Launch a Session clip on one track while the rest of your Arrangement plays, using the optional per-track setting</li>
         <li>Drag a volume automation segment or enter an exact value. Capture recent fader moves before you stop playback.</li>
-        <li>Click the grid below the last track to jump straight to another part of the mix</li>
+        <li>Show extra automation lanes on the Master and returns. Map the tempo control to a MIDI controller or a key from the BPM menu.</li>
+        <li>At 44.1 and 48 kHz, Main playback preserves more short peaks while protecting against sustained loud passages.</li>
+        <li>Click <b>Export</b> beside <b>Snap Clips to Grid</b>. Choose the mix or individual tracks, set the range and save a WAV, AIFF or FLAC. Add a 320 kbps MP3 in the same pass.</li>
+        <li>For loud 16-bit or 24-bit exports, lower the level or turn on <b>Peak Protection</b>. It starts off. Playback trim only changes what you hear.</li>
       </ul>
     </article>
   </div>
@@ -126,6 +130,16 @@
 
 <section id="screens" class="section">
   <h2>A closer look</h2>
+  <div id="studio" class="studio-gallery">
+    <figure>
+      <img src="assets/img/shot_sp_main.webp" data-full="assets/img/shot_sp_main_full.webp" alt="Aural Studio Pro showing Afterglow, a 64-bar arrangement with colored audio waveforms and MIDI notes across six sections. The Lead track has Wavetable, EQ-8, Delay and Reverb." width="1600" height="900" loading="lazy">
+      <figcaption><b>Aural Studio Pro</b> &middot; Follow the lead from verse to drop in Afterglow. When you’re ready to render, click <b>Export</b> next to the snap button in the top bar.</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/img/shot_sp_tempo.webp" data-full="assets/img/shot_sp_tempo_full.webp" alt="Afterglow with Song Tempo automation on the Master track. The red line reaches 98 BPM at the start of the build and rises to 132 BPM at the drop." width="1600" height="900" loading="lazy">
+      <figcaption><b>BPM automation</b> &middot; The same project slows to 98 BPM for the build and reaches 132 BPM at the drop. Right-click BPM to show the Song Tempo lane.</figcaption>
+    </figure>
+  </div>
   <div class="gallery">
     <figure><img src="assets/img/shot_bg_main.webp" alt="Beatgrid, Warp &amp; Video: track queue, waveform, Harmony Wheel and beatgrid controls" width="1600" height="960" loading="lazy"><figcaption>Beatgrid, Warp &amp; Video: Smart or Fixed grid, Stabilize Tempo, Re-pitch, Beat slice or Vinyl</figcaption></figure>
     <figure><img src="assets/img/shot_at_main.webp" alt="Analyze, Key &amp; Tag: library with key, tempo, energy and cue points" width="1600" height="980" loading="lazy"><figcaption>Analyze, Key &amp; Tag: key, tempo, energy and cue points for your whole library</figcaption></figure>
@@ -133,8 +147,7 @@
     <figure><img src="assets/img/shot_mp_main.webp" alt="Master &amp; Polish: player, loudness, smart preset, tone and width graphs, EQ and six modules" width="1600" height="1103" loading="lazy"><figcaption>Master &amp; Polish: a first master from the closest smart preset, heard live</figcaption></figure>
     <figure class="wide"><img src="assets/img/shot_bg_library.webp" alt="Beatgrid, Warp &amp; Video with the Library tab: the Analyze, Key &amp; Tag library with cover art, key and tempo beside the grid" width="1600" height="863" loading="lazy"><figcaption>The Library tab: your Analyze, Key &amp; Tag library beside the grid. Click a song to edit it.</figcaption></figure>
     <figure class="wide"><img src="assets/img/shot_mp_modules.webp" alt="Master &amp; Polish EQ and modules: transient, compress, stereo, drive, limiter and output" width="1382" height="545" loading="lazy"><figcaption>The EQ and six modules, each with its own undo and redo</figcaption></figure>
-    <figure class="wide"><img src="assets/img/shot_workspace_selector.webp" alt="The workspace selector with its four workspaces" width="1188" height="938" loading="lazy"><figcaption>Pick one of four workspaces and switch any time</figcaption></figure>
-    <figure class="wide"><img src="assets/img/shot_sp_main.webp" data-full="assets/img/shot_sp_main_full.webp" alt="Aural Studio Pro: a full arrangement with song stems, MIDI tracks, a riser, Reverb and Delay returns, sections and a loop, with the Lead synth's instrument, EQ and delay in the device panel" width="1600" height="878" loading="lazy"><figcaption>Aural Studio Pro: arrange, record and mix with instruments, effects and plug-ins, and export (music videos included)</figcaption></figure>
+    <figure class="wide suite"><img src="assets/img/shot_workspace_selector.webp" alt="The workspace selector with its four workspaces" width="1188" height="938" loading="lazy"><figcaption>Pick one of four workspaces and switch any time</figcaption></figure>
     <figure class="tall"><img src="assets/img/shot_bg_zoom.webp" alt="Zoomed-in beatgrid on a 128 BPM house track: every kick sits on a beat line and each bar line on the downbeat" width="1215" height="1006" loading="lazy"><figcaption>Zoomed in: every kick on a beat line, every bar line on the downbeat</figcaption></figure>
     <figure class="tall"><img src="assets/img/shot_dlg_harmony_guide.webp" alt="Harmony Mixing Guide" width="775" height="900" loading="lazy"><figcaption>Built-in Harmony Mixing Guide</figcaption></figure>
   </div>
@@ -143,7 +156,7 @@
     <figure><img src="assets/img/shot_dlg_export_stems.webp" alt="Export stems dialog" width="413" height="259" loading="lazy"><figcaption>Export all or only selected stems</figcaption></figure>
     <figure><img src="assets/img/shot_aural_strip_eq.webp" alt="Deck EQ strip" width="165" height="459" loading="lazy"><figcaption>Deck EQ</figcaption></figure>
   </div>
-  <p class="fine center">Guide screenshots may show an earlier layout. Album covers are blurred.</p>
+  <p class="fine center">Afterglow shows Studio Pro 1.0.23. Other workspace layouts may vary. Album covers are blurred.</p>
 </section>
 
 <section id="download" class="section download">
@@ -152,11 +165,10 @@
     <div>
       <h3>Aural Beat Studio <span class="pill small">early alpha</span></h3>
       <p>Windows 10 / 11 (64-bit) · free</p>
-      <a class="btn btn-primary" href="https://github.com/djpinousa/Aural-Beat-Studio/releases/latest">Get installer (1.0.22)</a>
-      <p><strong>Already using 1.0.22?</strong> To give new clips different colors right away, open Studio Pro and choose <b>Settings → Appearance → Track and clip colours → New clips → Distinct</b>.</p>
-      <p>Or download the updated 1.0.22 installer, close Aural Beat Studio, run the installer and choose <b>Repair</b>. The update sets blank color preferences in older profiles to <b>Distinct</b> once, even if you previously chose <b>Track colour</b>. You can switch back to <b>Track colour</b> at any time.</p>
-      <p class="guide-links"><a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.22/AuralBeatStudio_User_Guide_Alpha_1.0.22.pdf">Beat Studio guide (PDF)</a><a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.22/AuralStudioPro_User_Guide_Alpha_1.0.22.pdf">Studio Pro guide (PDF)</a></p>
-      <p class="fine">See the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/tag/v1.0.22">release notes</a> for changes, compatibility notes and known limits. <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases">All releases</a></p>
+      <a class="btn btn-primary" href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.23/AuralBeatStudio_Setup_Alpha_1.0.23.exe">Get installer (1.0.23)</a>
+      <p>Close Aural Beat Studio before installing. Back up your projects and save edits under a new name. Older versions can lose newer settings.</p>
+      <p class="guide-links"><a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.23/AuralBeatStudio_User_Guide_Alpha_1.0.23.pdf">Beat Studio guide (PDF)</a><a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.23/AuralStudioPro_User_Guide_Alpha_1.0.23.pdf">Studio Pro guide (PDF)</a></p>
+      <p class="fine">See the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/tag/v1.0.23">release notes</a> for changes, compatibility notes and known limits. <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases">All releases</a></p>
       <div class="mac-soon"><b>macOS</b> <span class="pill small">coming soon</span><p>A macOS version is in the works and coming soon. Check back here for it.</p></div>
     </div>
     <div class="req">
@@ -169,8 +181,8 @@
       </ul>
       <h4>Good to know</h4>
       <ul>
-        <li>The installer isn't code-signed yet, so Windows may show "Windows protected your PC". Check the installer against the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.22/SHA256SUMS.txt">published SHA-256 checksums</a> before installation.</li>
-        <li>The first analysis can take longer. Save new versions of your projects under different names so you can still open the originals in earlier releases.</li>
+        <li>The installer isn't code-signed yet, so Windows may show "Windows protected your PC". Check the installer against the <a href="https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.23/SHA256SUMS.txt">published SHA-256 checksums</a> before installation.</li>
+        <li>The first analysis can take longer.</li>
         <li>Uninstall any time from Windows Settings → Apps.</li>
       </ul>
     </div>

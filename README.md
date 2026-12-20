@@ -9,23 +9,27 @@ Aural Beat Studio is a free Windows app for DJs and producers. Choose from four 
 - **Master & Polish** suggests a starting point from 166 presets. Adjust tone, stereo width, dynamics and loudness, then export a 24-bit WAV.
 - **Aural Studio Pro** brings the same beat grid, stems and video engine into a studio for arranging, recording, mixing and exporting audio and MIDI.
 
-## New in 1.0.22
+## New in 1.0.23
 
-> **Already using 1.0.22?** To give new clips different colors right away, open Studio Pro and choose **Settings → Appearance → Track and clip colours → New clips → Distinct**.
->
-> Or download the updated 1.0.22 installer, close Aural Beat Studio, run the installer and choose **Repair**. The update sets blank color preferences in older profiles to **Distinct** once, even if you previously chose **Track colour**. You can switch back to **Track colour** at any time.
+Right-click **BPM** in Aural Studio Pro and choose **Show Automation**. Draw a tempo change on **Master → Song Tempo**. Use **Show Automation In New Lane** to keep the existing envelope visible. The same menu offers MIDI and key mapping.
 
-Try the A/B crossfader in Studio Pro. Put one track on A and another on B, leave the drums unassigned, then move the fader to blend the two tracks while the drums stay steady. Double-click the fader to center it.
+![Afterglow in Aural Studio Pro with six sections of audio and MIDI and a Wavetable lead](assets/img/shot_sp_main.webp)
 
-You can also capture a MIDI phrase after playing it, build a performance from several takes and apply the groove of one clip to another. Studio Pro adds seven themes, color-coded stems and a layout that adapts as you resize the window.
+- Build a chain from 52 built-in devices, including 17 instruments, 28 audio effects and 7 MIDI effects. Try the updated Gate, Vocoder and Drive Saturator on audio, or Arpeggiator and Random on MIDI.
+- Compare new settings on a fresh device. Saved projects keep their stored settings. The Chord fix also helps prevent stuck notes in existing strums.
+- See more than one envelope on a return or the Master track. New projects keep centered tracks at unity gain. Existing projects retain their pan settings.
+- Click **Export** beside **Snap Clips to Grid** to save your mix or individual tracks. Choose WAV, AIFF or FLAC and optionally add a 320 kbps MP3.
+- For loud 16-bit or 24-bit exports, lower the level or enable **Peak Protection**. It starts off. A 32-bit float WAV retains peaks above 0 dBFS with **Normalize** off. Playback trim leaves the export level unchanged.
 
-[Website](https://djpinousa.github.io/Aural-Beat-Studio/) · [Latest Windows release](https://github.com/djpinousa/Aural-Beat-Studio/releases/latest) · [1.0.22 release notes](https://github.com/djpinousa/Aural-Beat-Studio/releases/tag/v1.0.22)
+[See the full project and tempo automation](https://djpinousa.github.io/Aural-Beat-Studio/#studio)
 
-[Beat Studio guide (PDF)](https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.22/AuralBeatStudio_User_Guide_Alpha_1.0.22.pdf) · [Studio Pro guide (PDF)](https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.22/AuralStudioPro_User_Guide_Alpha_1.0.22.pdf)
+[Website](https://djpinousa.github.io/Aural-Beat-Studio/) · [Latest Windows release](https://github.com/djpinousa/Aural-Beat-Studio/releases/latest) · [1.0.23 release notes](https://github.com/djpinousa/Aural-Beat-Studio/releases/tag/v1.0.23)
+
+[Beat Studio guide (PDF)](https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.23/AuralBeatStudio_User_Guide_Alpha_1.0.23.pdf) · [Studio Pro guide (PDF)](https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.23/AuralStudioPro_User_Guide_Alpha_1.0.23.pdf)
 
 > This **early alpha** runs on 64-bit Windows 10 and 11. Keep backups and use project copies. Earlier versions can discard new project settings when saving.
 >
-> Windows SmartScreen may warn you because the installer is unsigned. Compare the installer’s SHA-256 hash with the [published checksums](https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.22/SHA256SUMS.txt) before installing.
+> Windows SmartScreen may warn you because the installer is unsigned. Compare the installer’s SHA-256 hash with the [published checksums](https://github.com/djpinousa/Aural-Beat-Studio/releases/download/v1.0.23/SHA256SUMS.txt) before installing.
 
 ## Support
 
